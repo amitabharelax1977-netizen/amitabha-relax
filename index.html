@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amitabha Relax Masszázs</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --accent: #d4af37;
+            --accent-glow: rgba(212, 175, 55, 0.4);
+            --bg-dark: #050505;
+            --female-accent: #e5a1a1;
+        }
+
+        body {
+            margin: 0; padding: 0; font-family: 'Inter', sans-serif; color: white; background-color: var(--bg-dark);
+            background-image: linear-gradient(to bottom, rgba(5, 5, 5, 0.75), rgba(5, 5, 5, 0.95)), url('image_fd93ae.jpg.JPG');
+            background-attachment: fixed; background-size: cover; background-position: center;
+        }
+
+        nav { padding: 15px; text-align: center; background: rgba(0,0,0,0.6); backdrop-filter: blur(15px); border-bottom: 1px solid rgba(212, 175, 55, 0.2); position: sticky; top: 0; z-index: 1000; }
+        .logo-text { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: var(--accent); letter-spacing: 5px; }
+
+        header { padding: 60px 20px; max-width: 800px; margin: 0 auto; text-align: center; }
+
+        .profil-kep {
+            width: 170px; height: 170px; border-radius: 50%; border: 2px solid var(--accent);
+            padding: 6px; object-fit: cover; box-shadow: 0 0 30px rgba(0,0,0,0.8), 0 0 20px var(--accent-glow); margin-bottom: 25px;
+        }
+
+        h1 { font-family: 'Playfair Display', serif; font-size: clamp(2.8rem, 8vw, 4.5rem); margin: 0; }
+        h1 span { color: var(--accent); }
+        .subtitle { font-weight: 300; letter-spacing: 5px; text-transform: uppercase; color: #d1d1d1; margin-bottom: 50px; font-size: 0.85rem; }
+
+        .glass-card {
+            background: rgba(15, 15, 15, 0.65); backdrop-filter: blur(25px); -webkit-backdrop-filter: blur(25px);
+            border: 1px solid rgba(212, 175, 55, 0.25); border-radius: 30px;
+            padding: 40px 30px; margin: 20px auto; max-width: 480px; box-shadow: 0 25px 60px rgba(0,0,0,0.7);
+        }
+
+        .description-text { font-size: 1rem; color: #ccc; margin-bottom: 25px; font-style: italic; line-height: 1.6; }
+
+        .price-row { display: flex; justify-content: space-between; margin: 18px 0; padding-bottom: 12px; border-bottom: 1px solid rgba(212, 175, 55, 0.15); font-size: 1.1rem; }
+        .price-row span:last-child { color: var(--accent); font-weight: 700; }
+
+        .nonap-special {
+            background: linear-gradient(135deg, rgba(229, 161, 161, 0.18) 0%, rgba(212, 175, 55, 0.08) 100%);
+            border: 1px solid var(--female-accent);
+            padding: 25px; border-radius: 20px; margin: 35px 0;
+            position: relative; overflow: hidden;
+        }
+
+        .nonap-title { color: var(--female-accent); font-family: 'Playfair Display', serif; font-size: 1.5rem; margin: 0 0 12px 0; }
+        .discount-badge {
+            display: inline-block; background: var(--female-accent); color: #000;
+            padding: 6px 16px; border-radius: 50px; font-weight: 900; margin-top: 15px;
+            animation: pulse-glow 2s infinite;
+        }
+
+        @keyframes pulse-glow {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(229, 161, 161, 0.6); }
+            70% { transform: scale(1.03); box-shadow: 0 0 0 10px rgba(229, 161, 161, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(229, 161, 161, 0); }
+        }
+
+        /* VÉLEMÉNYEK STÍLUSA */
+        .reviews-container { margin-top: 40px; text-align: left; }
+        .review-card { background: rgba(255,255,255,0.03); padding: 15px; border-radius: 15px; margin-bottom: 15px; border-left: 3px solid var(--accent); }
+        .review-text { font-size: 0.9rem; font-style: italic; color: #ddd; margin: 0; }
+        .review-author { font-size: 0.8rem; color: var(--accent); margin-top: 5px; display: block; text-align: right; }
+
+        .contact-area { margin-top: 35px; display: flex; flex-direction: column; gap: 15px; }
+        .btn { display: block; padding: 20px; text-decoration: none; font-weight: 700; border-radius: 15px; text-transform: uppercase; transition: all 0.4s; text-align: center; }
+        .btn-phone { background: var(--accent); color: #000; }
+        .btn-email { background: rgba(255, 255, 255, 0.05); color: white; border: 1px solid rgba(255, 255, 255, 0.15); }
+        .btn:hover { transform: translateY(-5px); filter: brightness(1.15); }
+
+        .map-link { color: #999; text-decoration: none; font-size: 0.95rem; display: inline-flex; align-items: center; gap: 8px; margin-top: 35px; transition: 0.3s; }
+        .map-link:hover { color: var(--accent); }
+
+        footer { padding: 60px 20px; color: #777; font-size: 0.8rem; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo-text">AMITABHA RELAX</div>
+    </nav>
+
+    <header>
+        <img src="profil.JPG" alt="Masszőr" class="profil-kep">
+
+        <h1>Amitabha <span>Relax</span></h1>
+        <p class="subtitle">Szakértő masszázs az Ön nyugalmáért</p>
+
+        <div class="glass-card">
+            <p class="description-text">"Stresszoldás, mély izomlazítás és teljes felfrissülés Ajka szívében."</p>
+            
+            <h2 style="color: var(--accent); font-family: 'Playfair Display'; margin: 0 0 20px 0; font-size: 1.8rem;">Kínálatunk</h2>
+            
+            <div class="price-row">
+                <span>Svéd masszázs (60 perc)</span>
+                <span>8.000 Ft</span>
+            </div>
+            <div class="price-row" style="border: none;">
+                <span>Svéd masszázs (90 perc)</span>
+                <span>12.000 Ft</span>
+            </div>
+
+            <div class="nonap-special">
+                <h3 class="nonap-title">Ünnepi Kedveskedés</h3>
+                <p style="font-size: 0.95rem; color: #f0f0f0; margin: 0;">Szeretettel várok minden hölgy vendéget márciusban egy megújuló élményre!</p>
+                <div class="discount-badge">-50% KEDVEZMÉNY</div>
+            </div>
+
+            <div class="reviews-container">
+                <h4 style="color: var(--accent); margin-bottom: 15px; font-family: 'Playfair Display';">Vendégeim mondták</h4>
+                <div class="review-card">
+                    <p class="review-text">"Profi mozdulatok, teljes kikapcsolódás. Csak ajánlani tudom!"</p>
+                    <span class="review-author">- Katalin</span>
+                </div>
+                <div class="review-card">
+                    <p class="review-text">"Hónapok óta fájt a hátam, de a masszázs után végre fellélegeztem."</p>
+                    <span class="review-author">- Gábor</span>
+                </div>
+            </div>
+
+            <div class="contact-area">
+                <a href="tel:+36706152608" class="btn btn-phone">📞 +36 70 615 2608</a>
+                <a href="mailto:amitabharelax1977@gmail.com" class="btn btn-email">✉️ E-mail küldése</a>
+            </div>
+        </div>
+        
+        <a href="https://www.google.com/maps/search/?api=1&query=Ajka" target="_blank" class="map-link">
+           <span>📍</span> Ajka és környéke (Útvonaltervezés)
+        </a>
+    </header>
+
+    <footer>
+        &copy; 2026 Amitabha Relax<br>
+        Minden jog fenntartva.
+    </footer>
+
+</body>
+</html>
